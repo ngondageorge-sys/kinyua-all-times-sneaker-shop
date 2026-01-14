@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Order Form | Kinyua Sneaker Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1 class="title">Order Your Sneakers</h1>
+  <h2 class="subtitle">Fill in your details below</h2>
+
+  <form class="order-form" onsubmit="submitOrder(event)">
+
+    <label>Full Name</label><br>
+    <input type="text" placeholder="Enter your name" required><br><br>
+
+    <label>Phone Number</label><br>
+    <input type="tel" placeholder="0712345678" required><br><br>
+
+    <label>Location</label><br>
+    <input type="text" placeholder="Town / Area" required><br><br>
+
+    <label>Delivery Option</label><br>
+    <input type="radio" name="delivery" required> Deliver to my location<br>
+    <input type="radio" name="delivery"> Self pickup<br><br>
+
+    <button type="submit" class="btn">Submit Order</button>
+
+  </form>
+
+  <script>
+    function submitOrder(event) {
+      event.preventDefault(); // stop page reload
+      alert("✅ Your order has been received!");
+      window.location.href = "index.html"; // go back to beginning
+    }
+  </script>
+
+</body>
+</html>

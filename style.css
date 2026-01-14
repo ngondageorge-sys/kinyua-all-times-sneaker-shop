@@ -1,0 +1,85 @@
+/* background */
+body {
+  background-image: url("download (5).jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  font-family: Arial, sans-serif;
+  color: white;
+  margin: 0;
+}
+
+/* headings */
+.title {
+  text-align: center;
+}
+
+.subtitle {
+  text-align: center;
+}
+
+/* scrolling text */
+.scroll-container {
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.scroll-text {
+  display: inline-block;
+  animation: scroll-right 15s linear infinite;
+}
+
+@keyframes scroll-right {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100%); }
+}
+
+/* shoes grid – 2 per row */
+.shoes-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  padding: 20px;
+  text-align: center;
+}
+
+/* shoe card */
+.shoe {
+  background: rgba(255,255,255,0.8);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.shoe h3,
+.shoe p {
+  color: black;
+}
+
+.shoe img {
+  width: 300px;
+  max-width: 100%;
+}
+
+/* button */
+.btn {
+  background-color: dimgrey;
+  padding: 12px 40px;
+  font-size: 22px;
+  cursor: pointer;
+  color: aliceblue;
+  border: none;
+  border-radius: 5px;
+}
+.order-form {
+  background: rgba(255, 255, 255, 0.9);
+  width: 350px;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 10px;
+  color: black;
+}
+
+.order-form input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+}
